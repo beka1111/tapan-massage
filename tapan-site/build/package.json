@@ -1,0 +1,13 @@
+{
+  "name": "tapan-site-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сборка сайта TAPAN в один автономный HTML",
+  "scripts": {
+    "build:css": "tailwindcss -i input.css -o output.css --minify",
+    "build": "npm run build:css && python3 build_standalone.py"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

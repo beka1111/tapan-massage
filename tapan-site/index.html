@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAPAN — Массажный центр в Бишкеке | Ак-Босого, Чуй-32</title>
+<meta name="description" content="Массажный центр TAPAN в Бишкеке, Ак-Босого, Чуй-32, 45А. Взрослый, детский, вакуумный и китайский массаж стоп. Запись по WhatsApp +996 708 084 545.">
+<meta name="keywords" content="массаж Бишкек, массаж Ак-Босого, TAPAN, вакуумный массаж, китайский массаж стоп">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+.gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%); }
+.gradient-text { background: linear-gradient(135deg, #14b8a6 0%, #06b6d4 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.glow { box-shadow: 0 0 40px rgba(20, 184, 166, 0.3); }
+.glow-text { text-shadow: 0 0 30px rgba(20, 184, 166, 0.5); }
+.card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 60px rgba(20, 184, 166, 0.2); border-color: #14b8a6; }
+.fade-in { animation: fadeIn 0.8s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.pulse-glow { animation: pulseGlow 2s ease-in-out infinite; }
+@keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 20px rgba(20, 184, 166, 0.4); } 50% { box-shadow: 0 0 40px rgba(20, 184, 166, 0.8); } }
+.float { animation: float 3s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.counter-up { animation: counterUp 2s ease-out forwards; }
+@keyframes counterUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+details[open] summary ~ * { animation: fadeIn 0.5s ease-out; }
+details summary { cursor: pointer; list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before {
+  content: '+ ';
+  color: #14b8a6;
+  font-weight: bold;
+}
+details[open] summary::before {
+  content: '− ';
+}
+</style>
+</head>
+<body class="gradient-bg text-white antialiased">
+
+<!-- Навигация -->
+<nav class="fixed top-0 w-full bg-slate-900/80 backdrop-blur-lg border-b border-slate-800 z-50">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+    <a href="#" class="text-2xl font-bold gradient-text">TAPAN</a>
+    <div class="hidden md:flex items-center gap-6 text-sm">
+      <a href="#services" class="text-slate-300 hover:text-teal-400 transition-colors">Услуги</a>
+      <a href="#why" class="text-slate-300 hover:text-teal-400 transition-colors">О нас</a>
+      <a href="#works" class="text-slate-300 hover:text-teal-400 transition-colors">Работы</a>
+      <a href="#reviews" class="text-slate-300 hover:text-teal-400 transition-colors">Отзывы</a>
+      <a href="#faq" class="text-slate-300 hover:text-teal-400 transition-colors">Вопросы</a>
+      <a href="#contact" class="bg-teal-500 hover:bg-teal-400 text-slate-900 px-5 py-2 rounded-full font-semibold transition-all hover:scale-105">
+        Записаться
+      </a>
+    </div>
+    <a href="https://wa.me/996708084545" class="md:hidden text-teal-400 text-2xl">💬</a>
+  </div>
+</nav>
+
+<!-- Первый экран -->
+<header class="min-h-screen flex items-center justify-center pt-20 pb-10 px-4 relative overflow-hidden">
+  <div class="absolute top-20 -left-20 w-72 h-72 bg-teal-500/10 rounded-full blur-3xl float"></div>
+  <div class="absolute bottom-20 -right-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl float" style="animation-delay: 1s"></div>
+
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+    <div class="fade-in">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-6">
+        ✨ Массажный центр на Ак-Босого
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        <span class="gradient-text glow-text">TAPAN</span> — место силы для вашего тела
+      </h1>
+      <p class="text-lg text-slate-300 mb-6 leading-relaxed">
+        Снимаем мышечное напряжение, возвращаем телу лёгкость. Профессиональный массаж в центре Бишкека с 7:00 утра.
+      </p>
+
+      <!-- Счётчики -->
+      <div class="grid grid-cols-3 gap-4 mb-8 py-4 border-y border-slate-700/50">
+        <div class="text-center">
+          <div class="text-2xl md:text-3xl font-bold gradient-text">4</div>
+          <div class="text-xs text-slate-400 mt-1">видов массажа</div>
+        </div>
+        <div class="text-center border-x border-slate-700/50">
+          <div class="text-2xl md:text-3xl font-bold gradient-text">от 800</div>
+          <div class="text-xs text-slate-400 mt-1">сом за сеанс</div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl md:text-3xl font-bold gradient-text">7:00</div>
+          <div class="text-xs text-slate-400 mt-1">начало приёма</div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#contact" class="pulse-glow bg-gradient-to-r from-teal-500 to-cyan-500 text-slate-900 px-8 py-4 rounded-full font-bold text-lg transition-all hover:scale-105 text-center">
+          Записаться на сеанс
+        </a>
+        <a href="https://wa.me/996708084545" class="border-2 border-slate-700 hover:border-teal-500 text-slate-300 hover:text-teal-400 px-8 py-4 rounded-full font-semibold text-lg transition-all text-center">
+          💬 WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="fade-in hidden md:block">
+      <div class="relative">
+        <div class="w-full aspect-square rounded-3xl border border-teal-500/30 overflow-hidden glow">
+          <img src="img/photo-stopa-side.jpg" alt="Вакуумный массаж спины в центре TAPAN" class="w-full h-full object-cover" style="object-position:50% 18%">
+        </div>
+        <div class="absolute -bottom-6 -left-6 bg-slate-800/90 backdrop-blur p-4 rounded-2xl border border-teal-500/30">
+          <div class="text-teal-400 text-sm mb-1">Массажный центр</div>
+          <div class="text-sm text-slate-300">Чуй-32, 45А</div>
+        </div>
+        <div class="absolute -top-4 -right-4 bg-gradient-to-br from-teal-500 to-cyan-500 text-slate-900 px-4 py-2 rounded-2xl font-bold text-sm transform rotate-3">
+          с 7:00 утра
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Скидка через сайт -->
+<section class="py-6 px-4 relative">
+  <div class="max-w-6xl mx-auto">
+    <div class="bg-gradient-to-r from-teal-500/20 via-cyan-500/20 to-blue-500/20 border-2 border-teal-500/50 rounded-2xl p-6 text-center">
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <span class="text-3xl">🎁</span>
+        <div>
+          <div class="text-xl font-bold gradient-text">Скидка 200 сом за запись через сайт</div>
+          <div class="text-sm text-slate-300 mt-1">Запишитесь через эту страницу и напишите в WhatsApp: <span class="text-teal-300 font-semibold">«Записался через сайт»</span> — получите скидку 200 сом на первый визит</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Правила записи -->
+<section class="py-8 px-4 relative">
+  <div class="max-w-6xl mx-auto">
+    <div class="bg-gradient-to-br from-red-500/10 to-orange-500/10 border border-red-500/30 rounded-2xl p-6">
+      <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">⏰</div>
+        <div>
+          <h3 class="text-xl font-bold text-white mb-3">Важно: правила записи и прихода</h3>
+          <ul class="space-y-2 text-slate-300">
+            <li class="flex items-start gap-2">
+              <span class="text-teal-400 mt-1">✓</span>
+              <span><span class="text-white font-semibold">Только по предварительной записи</span> через WhatsApp +996 708 084 545. Без записи не принимаем.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-400 mt-1">✓</span>
+              <span><span class="text-white font-semibold">Приходите вовремя.</span> Опоздание больше чем на 10 минут = сеанс переносится на другое время или отменяется.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-400 mt-1">✓</span>
+              <span><span class="text-white font-semibold">Если опаздываете — предупредите.</span> Напишите в WhatsApp минимум за 30 минут до сеанса.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-400 mt-1">✓</span>
+              <span><span class="text-white font-semibold">Не можете прийти — отмените заранее.</span> Бесплатная отмена за 2+ часа. Частые отмены без предупреждения = запись по предоплате.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Виды массажа -->
+<section id="services" class="py-20 px-4 relative">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        Виды и цены
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Что мы <span class="gradient-text">предлагаем</span></h2>
+      <p class="text-slate-400 text-lg">От классического расслабления до восточных техник</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1. Массаж спины -->
+      <div class="card-hover bg-gradient-to-br from-slate-800/70 to-slate-800/30 backdrop-blur border border-slate-700 rounded-2xl p-8 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-teal-500/10 rounded-full blur-2xl"></div>
+        <div class="relative z-10">
+          <div class="flex items-start justify-between mb-4">
+            <div class="text-6xl">💆‍♂️</div>
+            <span class="px-3 py-1 bg-teal-500/20 text-teal-300 text-xs font-bold rounded-full border border-teal-500/30">
+              ОСНОВНОЙ
+            </span>
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Массаж спины</h3>
+          <p class="text-slate-400 mb-4">
+            Классический массаж спины. Прорабатываем поясницу, зону между лопатками и шею. Подходит офисным работникам и тем, кто много сидит.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Поясница</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Шея</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Лопатки</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Застой</span>
+          </div>
+          <div class="flex items-center justify-between mb-6 pt-4 border-t border-slate-700/50">
+            <div>
+              <div class="text-xs text-slate-500 mb-1">Цена за сеанс</div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-4xl font-bold gradient-text">1000</span>
+                <span class="text-slate-400">сом</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-slate-500 mb-1">Длительность</div>
+              <div class="text-lg font-semibold text-teal-300">⏱ 40 мин</div>
+            </div>
+          </div>
+          <a href="#contact" class="block text-center bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-slate-900 py-3 rounded-full font-semibold transition-all">
+            Записаться →
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. Массаж ног -->
+      <div class="card-hover bg-gradient-to-br from-slate-800/70 to-slate-800/30 backdrop-blur border border-slate-700 rounded-2xl p-8 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl"></div>
+        <div class="relative z-10">
+          <div class="flex items-start justify-between mb-4">
+            <div class="text-6xl">🦵</div>
+            <span class="px-3 py-1 bg-blue-500/20 text-blue-300 text-xs font-bold rounded-full border border-blue-500/30">
+              ХИТ
+            </span>
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Массаж ног</h3>
+          <p class="text-slate-400 mb-4">
+            Глубокая проработка мышц ног. Снимает усталость и тяжесть, улучшает кровообращение. После долгой ходьбы или тренировки.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Бёдра</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Икры</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Стопы</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Отёки</span>
+          </div>
+          <div class="flex items-center justify-between mb-6 pt-4 border-t border-slate-700/50">
+            <div>
+              <div class="text-xs text-slate-500 mb-1">Цена за сеанс</div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-4xl font-bold gradient-text">1500</span>
+                <span class="text-slate-400">сом</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-slate-500 mb-1">Длительность</div>
+              <div class="text-lg font-semibold text-teal-300">⏱ 60 мин</div>
+            </div>
+          </div>
+          <a href="#contact" class="block text-center bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-400 hover:to-cyan-400 text-slate-900 py-3 rounded-full font-semibold transition-all">
+            Записаться →
+          </a>
+        </div>
+      </div>
+
+      <!-- 3. Детский массаж -->
+      <div class="card-hover bg-gradient-to-br from-slate-800/70 to-slate-800/30 backdrop-blur border border-slate-700 rounded-2xl p-8 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-cyan-500/10 rounded-full blur-2xl"></div>
+        <div class="relative z-10">
+          <div class="flex items-start justify-between mb-4">
+            <div class="text-6xl">👶</div>
+            <span class="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs font-bold rounded-full border border-cyan-500/30">
+              ДЕТЯМ
+            </span>
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Детский массаж</h3>
+          <p class="text-slate-400 mb-4">
+            Мягкие и безопасные техники для малышей и подростков. Помогаем при нарушениях осанки, для профилактики и укрепления.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">От 1 года</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Осанка</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Укрепление</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Профилактика</span>
+          </div>
+          <div class="flex items-center justify-between mb-6 pt-4 border-t border-slate-700/50">
+            <div>
+              <div class="text-xs text-slate-500 mb-1">Цена за сеанс</div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-4xl font-bold gradient-text">1000</span>
+                <span class="text-slate-400">сом</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-slate-500 mb-1">Длительность</div>
+              <div class="text-lg font-semibold text-teal-300">⏱ 30 мин</div>
+            </div>
+          </div>
+          <a href="#contact" class="block text-center bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-slate-900 py-3 rounded-full font-semibold transition-all">
+            Записаться →
+          </a>
+        </div>
+      </div>
+
+      <!-- 4. Вакуумный массаж -->
+      <div class="card-hover bg-gradient-to-br from-slate-800/70 to-slate-800/30 backdrop-blur border border-slate-700 rounded-2xl p-8 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-full blur-2xl"></div>
+        <div class="relative z-10">
+          <div class="flex items-start justify-between mb-4">
+            <div class="text-6xl">🫧</div>
+            <span class="px-3 py-1 bg-purple-500/20 text-purple-300 text-xs font-bold rounded-full border border-purple-500/30">
+              ВОСТОЧНЫЙ
+            </span>
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Вакуумный массаж</h3>
+          <p class="text-slate-400 mb-4">
+            Баночная техника для глубокой проработки тканей. Улучшает кровообращение, ускоряет обмен веществ, снимает боли в спине.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Спина</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Поясница</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Антицеллюлитный</span>
+            <span class="px-2 py-1 bg-slate-700/50 text-slate-300 text-xs rounded-full">Глубокая проработка</span>
+          </div>
+          <div class="flex items-center justify-between mb-6 pt-4 border-t border-slate-700/50">
+            <div>
+              <div class="text-xs text-slate-500 mb-1">Цена за сеанс</div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-4xl font-bold gradient-text">800</span>
+                <span class="text-slate-400">сом</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-slate-500 mb-1">Длительность</div>
+              <div class="text-lg font-semibold text-teal-300">⏱ 40 мин</div>
+            </div>
+          </div>
+          <a href="#contact" class="block text-center bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-400 hover:to-pink-400 text-slate-900 py-3 rounded-full font-semibold transition-all">
+            Записаться →
+          </a>
+        </div>
+      </div>
+
+      <!-- 6. Китайский массаж стоп — особая техника -->
+      <div class="card-hover lg:col-span-3 mt-6 bg-gradient-to-r from-teal-500/20 via-cyan-500/20 to-blue-500/20 backdrop-blur border-2 border-teal-500/50 rounded-2xl p-8 md:p-10 relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 bg-teal-500/20 rounded-full blur-3xl"></div>
+        <div class="relative z-10 grid md:grid-cols-3 gap-8 items-center">
+          <div class="text-7xl md:text-8xl text-center md:text-left">🦶</div>
+          <div class="md:col-span-2">
+            <div class="inline-block px-3 py-1 bg-teal-500/30 text-teal-300 text-xs font-bold rounded-full border border-teal-500/50 mb-3">
+              ⭐ ОСОБАЯ ТЕХНИКА
+            </div>
+            <h3 class="text-3xl md:text-4xl font-bold mb-3">Китайский массаж стоп</h3>
+            <p class="text-slate-300 mb-4 text-lg">
+              Восточная техника точечной работы со стопами. Помогает расслабиться, снять усталость и вернуть телу лёгкость.
+            </p>
+            <div class="flex flex-wrap gap-3 mb-6">
+              <span class="px-3 py-1 bg-slate-800/70 text-slate-300 text-sm rounded-full">Точечное воздействие</span>
+              <span class="px-3 py-1 bg-slate-800/70 text-slate-300 text-sm rounded-full">Точечная техника</span>
+              <span class="px-3 py-1 bg-slate-800/70 text-slate-300 text-sm rounded-full">Релакс-сеанс</span>
+              <span class="px-3 py-1 bg-slate-800/70 text-slate-300 text-sm rounded-full">Полное расслабление</span>
+            </div>
+            <div class="flex items-center gap-6 mb-6 flex-wrap">
+              <div>
+                <div class="text-xs text-slate-400 mb-1">Цена</div>
+                <div class="flex items-baseline gap-1">
+                  <span class="text-2xl font-bold gradient-text">Уточняйте</span>
+                  <span class="text-sm text-slate-400">в WhatsApp</span>
+                </div>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 mb-1">Длительность</div>
+                <div class="text-xl font-semibold text-teal-300">⏱ 60 мин</div>
+              </div>
+            </div>
+            <a href="#contact" class="inline-block bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-slate-900 px-8 py-3 rounded-full font-bold transition-all hover:scale-105">
+              Записаться →
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Преимущества -->
+<section id="why" class="py-20 px-4 bg-slate-900/50">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        Преимущества центра TAPAN
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Почему выбирают <span class="gradient-text">нас</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-hover bg-slate-800/40 border border-slate-700 rounded-2xl p-6">
+        <div class="w-14 h-14 bg-teal-500/10 rounded-2xl flex items-center justify-center text-3xl mb-4 border border-teal-500/30">🎓</div>
+        <h3 class="text-xl font-bold mb-3">Опытные мастера</h3>
+        <p class="text-slate-400">Опытные мастера. Работаем аккуратно и подбираем технику под вашу задачу.</p>
+      </div>
+
+      <div class="card-hover bg-slate-800/40 border border-slate-700 rounded-2xl p-6">
+        <div class="w-14 h-14 bg-teal-500/10 rounded-2xl flex items-center justify-center text-3xl mb-4 border border-teal-500/30">🌅</div>
+        <h3 class="text-xl font-bold mb-3">Утренние сеансы с 7:00</h3>
+        <p class="text-slate-400">Проснулись с зажатостью — записывайтесь на утро. С 7:00 до 12:00 принимаем каждый день.</p>
+      </div>
+
+      <div class="card-hover bg-slate-800/40 border border-slate-700 rounded-2xl p-6">
+        <div class="w-14 h-14 bg-teal-500/10 rounded-2xl flex items-center justify-center text-3xl mb-4 border border-teal-500/30">👨‍👩‍👧</div>
+        <h3 class="text-xl font-bold mb-3">Взрослым и детям</h3>
+        <p class="text-slate-400">Массаж для любого возраста — от 1 года и старше. Детский массаж с мягкими техниками.</p>
+      </div>
+
+      <div class="card-hover bg-slate-800/40 border border-slate-700 rounded-2xl p-6">
+        <div class="w-14 h-14 bg-teal-500/10 rounded-2xl flex items-center justify-center text-3xl mb-4 border border-teal-500/30">🏯</div>
+        <h3 class="text-xl font-bold mb-3">Восточные техники</h3>
+        <p class="text-slate-400">Вакуумный и китайский массаж стоп — то, что не делают обычные массажисты.</p>
+      </div>
+
+      <div class="card-hover bg-slate-800/40 border border-slate-700 rounded-2xl p-6">
+        <div class="w-14 h-14 bg-teal-500/10 rounded-2xl flex items-center justify-center text-3xl mb-4 border border-teal-500/30">🧼</div>
+        <h3 class="text-xl font-bold mb-3">Чистота и уют</h3>
+        <p class="text-slate-400">Чистые кабинеты, одноразовые простыни, антисептики, приятная атмосфера.</p>
+      </div>
+
+      <div class="card-hover bg-slate-800/40 border border-slate-700 rounded-2xl p-6">
+        <div class="w-14 h-14 bg-teal-500/10 rounded-2xl flex items-center justify-center text-3xl mb-4 border border-teal-500/30">💳</div>
+        <h3 class="text-xl font-bold mb-3">Удобная оплата</h3>
+        <p class="text-slate-400">Наличные, переводы Элсом, Мбанк, O!Деньги. Как вам удобно.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Отзывы -->
+<section id="reviews" class="py-20 px-4">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        Отзывы клиентов
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Что говорят <span class="gradient-text">клиенты</span></h2>
+      <p class="text-slate-400 mt-5 max-w-xl mx-auto leading-relaxed">Мы не публикуем выдуманные отзывы. Здесь появятся настоящие — от наших гостей.</p>
+    </div>
+
+    <div class="grid gap-6 max-w-2xl mx-auto">
+      <div class="card-hover bg-gradient-to-br from-teal-500/20 to-cyan-500/20 border border-teal-500/50 rounded-2xl p-6 flex flex-col justify-center items-center text-center">
+        <div class="text-5xl mb-4">💬</div>
+        <h3 class="text-xl font-bold mb-2">Ваш отзыв может быть здесь первым</h3>
+        <p class="text-slate-300 mb-4 text-sm">После сеанса напишите в WhatsApp — опубликуем его на сайте. Нам нужна честная обратная связь.</p>
+        <a href="https://wa.me/996708084545" class="text-teal-300 hover:text-teal-200 font-semibold">
+          Написать →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Наши работы — фото массажа -->
+<section id="works" class="py-20 px-4 bg-slate-900/50">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        📸 Наши работы
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Примеры наших <span class="gradient-text">работ</span></h2>
+      <p class="text-slate-400 text-lg">Реальные сеансы из нашего центра TAPAN на Ак-Босого</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+      <!-- 2. Вакуумный массаж спины -->
+      <div class="group relative overflow-hidden rounded-2xl border border-slate-700 hover:border-teal-500 transition-all aspect-square cursor-pointer">
+        <img src="img/photo-vakuum-back.jpg" alt="Массаж спины в TAPAN" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+          <span class="text-white font-semibold text-sm">Массаж спины</span>
+        </div>
+      </div>
+
+      <!-- 3. Колени -->
+      <div class="group relative overflow-hidden rounded-2xl border border-slate-700 hover:border-teal-500 transition-all aspect-square cursor-pointer">
+        <img src="img/photo-koleni.jpg" alt="Массаж ног в TAPAN" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+          <span class="text-white font-semibold text-sm">Массаж ног</span>
+        </div>
+      </div>
+
+      <!-- 4. Стопа сбоку -->
+      <div class="group relative overflow-hidden rounded-2xl border border-slate-700 hover:border-teal-500 transition-all aspect-square cursor-pointer">
+        <img src="img/photo-stopa-side.jpg" alt="Вакуумный массаж спины в TAPAN" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+          <span class="text-white font-semibold text-sm">Вакуумный массаж</span>
+        </div>
+      </div>
+
+      <!-- 5. Пятка -->
+      <div class="group relative overflow-hidden rounded-2xl border border-slate-700 hover:border-teal-500 transition-all aspect-square cursor-pointer">
+        <img src="img/photo-pyatka.jpg" alt="Вакуумный массаж пятки в TAPAN" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+          <span class="text-white font-semibold text-sm">Вакуум на пятке</span>
+        </div>
+      </div>
+
+      <!-- 6. Стопа снизу -->
+      <div class="group relative overflow-hidden rounded-2xl border border-slate-700 hover:border-teal-500 transition-all aspect-square cursor-pointer">
+        <img src="img/photo-stopa-bottom.jpg" alt="Стопа снизу в TAPAN" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+          <span class="text-white font-semibold text-sm">Рефлексотерапия</span>
+        </div>
+      </div>
+
+      <!-- 7. Две стопы -->
+      <div class="group relative overflow-hidden rounded-2xl border border-slate-700 hover:border-teal-500 transition-all aspect-square cursor-pointer col-span-2">
+        <img src="img/photo-two-stopy.jpg" alt="Две стопы — китайский массаж в TAPAN" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+          <span class="text-white font-semibold text-sm">Сеанс китайского массажа стоп</span>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="text-center text-slate-500 text-sm mt-8">
+      📍 Все фото сделаны в нашем центре TAPAN на Ак-Босого, Чуй-32, 45А
+    </p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-20 px-4 bg-slate-900/50">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        Частые вопросы
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Отвечаем на <span class="gradient-text">вопросы</span></h2>
+    </div>
+
+    <div class="space-y-3">
+      <details class="bg-slate-800/50 border border-slate-700 rounded-xl p-4">
+        <summary class="text-lg font-semibold text-white">Нужна ли предоплата для записи?</summary>
+        <p class="text-slate-400 mt-3">Нет. Записываетесь — приходите. Оплата после сеанса. Если не придёте без предупреждения — никаких штрафов, но лучше отменить заранее.</p>
+      </details>
+
+      <details class="bg-slate-800/50 border border-slate-700 rounded-xl p-4">
+        <summary class="text-lg font-semibold text-white">Что взять с собой?</summary>
+        <p class="text-slate-400 mt-3">Ничего. У нас есть полотенца, простыни одноразовые, тапочки. Приходите как есть. Если есть медицинские документы или результаты обследований — возьмите, поможет подобрать технику.</p>
+      </details>
+
+      <details class="bg-slate-800/50 border border-slate-700 rounded-xl p-4">
+        <summary class="text-lg font-semibold text-white">Есть ли противопоказания?</summary>
+        <p class="text-slate-400 mt-3">Да: высокая температура, острые воспаления, онкология, открытые раны. Если сомневаетесь — напишите в WhatsApp, подскажем, как лучше поступить.</p>
+      </details>
+
+      <details class="bg-slate-800/50 border border-slate-700 rounded-xl p-4">
+        <summary class="text-lg font-semibold text-white">Можно ли ребёнку с 1 года?</summary>
+        <p class="text-slate-400 mt-3">Да. У нас мягкая техника для детского тела. Перед первым сеансом рекомендуем консультацию педиатра — спросите у нас в WhatsApp, подскажем что нужно.</p>
+      </details>
+
+      <details class="bg-slate-800/50 border border-slate-700 rounded-xl p-4">
+        <summary class="text-lg font-semibold text-white">Можно прийти без записи?</summary>
+        <p class="text-slate-400 mt-3"><span class="text-white font-semibold">Нет, только по предварительной записи через WhatsApp +996 708 084 545.</span> Без записи не принимаем — это нужно, чтобы у мастера было свободное окно, и вы не ждали зря. Записывайтесь минимум за 1 час.</p>
+      </details>
+
+      <details class="bg-slate-800/50 border border-slate-700 rounded-xl p-4">
+        <summary class="text-lg font-semibold text-white">Где парковаться?</summary>
+        <p class="text-slate-400 mt-3">Рядом с центром есть парковка. Удобно и для тех, кто на машине, и для тех, кто на общественном транспорте — остановки рядом.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Как добраться -->
+<section class="py-20 px-4">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        📍 Как нас найти
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Массажный центр <span class="gradient-text">TAPAN</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <div class="space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 bg-teal-500/10 rounded-full flex items-center justify-center text-2xl flex-shrink-0">📍</div>
+            <div>
+              <div class="text-sm text-slate-400 mb-1">Адрес</div>
+              <div class="text-xl font-bold">г. Бишкек, Ак-Босого<br>ул. Чуй-32, дом 45А</div>
+              <a href="https://2gis.kg/bishkek/geo/70000001110678020/74.595755,42.925787" target="_blank" rel="noopener" class="text-sm text-teal-400 hover:text-teal-300 mt-1 inline-block">Открыть в 2ГИС →</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 bg-teal-500/10 rounded-full flex items-center justify-center text-2xl flex-shrink-0">⏰</div>
+            <div>
+              <div class="text-sm text-slate-400 mb-1">Режим работы</div>
+              <div class="text-xl font-bold">Каждый день с 7:00 до 12:00</div>
+              <div class="text-sm text-slate-400">Без выходных и праздников</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 bg-teal-500/10 rounded-full flex items-center justify-center text-2xl flex-shrink-0">📱</div>
+            <div>
+              <div class="text-sm text-slate-400 mb-1">Запись через WhatsApp</div>
+              <a href="https://wa.me/996708084545" class="text-xl font-bold hover:text-teal-400 transition-colors">+996 708 084 545</a>
+              <div class="text-sm text-slate-400">Отвечаем за 15 минут</div>
+            </div>
+          </div>
+          <a href="https://wa.me/996708084545" class="inline-block mt-6 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-400 hover:to-green-500 text-slate-900 px-8 py-4 rounded-full font-bold text-lg transition-all hover:scale-105">
+            💬 Записаться в WhatsApp →
+          </a>
+        </div>
+      </div>
+
+      <div class="card-hover bg-slate-800/30 backdrop-blur border border-slate-700 rounded-3xl overflow-hidden p-8 flex flex-col items-center justify-center text-center min-h-[450px]">
+        <div class="text-7xl mb-4">🗺️</div>
+        <h3 class="text-2xl font-bold mb-3">Откройте в 2ГИС</h3>
+        <p class="text-slate-400 mb-6 max-w-md">
+          Нажмите кнопку ниже — откроется карта с навигацией, отзывами и временем работы
+        </p>
+        <a href="https://2gis.kg/bishkek/geo/70000001110678020/74.595755,42.925787" target="_blank" rel="noopener" class="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-slate-900 px-8 py-4 rounded-full font-bold text-lg transition-all hover:scale-105 inline-block mb-3">
+          📍 Открыть в 2ГИС
+        </a>
+        <a href="https://maps.app.goo.gl/KxKGezENwiMAaUpC9" target="_blank" rel="noopener" class="text-teal-400 hover:text-teal-300 text-sm">
+          Или в Google Maps →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Финальный CTA -->
+<section class="py-20 px-4 bg-gradient-to-b from-slate-900/50 to-slate-900">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">Готовы <span class="gradient-text">почувствовать себя лучше?</span></h2>
+    <p class="text-xl text-slate-300 mb-8">Запишитесь через WhatsApp — ответим за 15 минут и подберём удобное время</p>
+    <a href="https://wa.me/996708084545" class="inline-block pulse-glow bg-gradient-to-r from-green-500 to-green-600 text-slate-900 px-12 py-5 rounded-full font-bold text-xl transition-all hover:scale-105">
+      💬 Записаться сейчас
+    </a>
+    <div class="mt-8 text-slate-400 text-sm">Каждый день · 7:00–12:00 · Ак-Босого, Чуй-32, 45А</div>
+  </div>
+</section>
+
+<!-- Контакты и форма -->
+<section id="contact" class="py-20 px-4 bg-slate-900/50">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <div class="inline-block px-4 py-1 bg-teal-500/10 border border-teal-500/30 rounded-full text-teal-400 text-sm mb-4">
+        Запись на сеанс
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Запишитесь <span class="gradient-text">прямо сейчас</span></h2>
+      <p class="text-slate-400 text-lg">Заполните форму — сайт сам откроет WhatsApp с готовым сообщением</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Форма -->
+      <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-2xl p-8">
+        <form id="bookingForm" class="space-y-4">
+          <div>
+            <label class="block text-sm font-semibold mb-2 text-slate-300">Ваше имя <span class="text-red-400">*</span></label>
+            <input type="text" required placeholder="Айгерим" class="w-full bg-slate-900/50 border border-slate-700 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:border-teal-500 focus:outline-none transition-colors">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2 text-slate-300">Телефон <span class="text-red-400">*</span></label>
+            <input type="tel" required placeholder="+996 700 123 456" class="w-full bg-slate-900/50 border border-slate-700 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:border-teal-500 focus:outline-none transition-colors">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2 text-slate-300">Какой массаж нужен <span class="text-red-400">*</span></label>
+            <select required class="w-full bg-slate-900/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:border-teal-500 focus:outline-none transition-colors">
+              <option value="">— выберите услугу —</option>
+              <option>Массаж спины (40 мин) — 1000 сом</option>
+              <option>Массаж ног (60 мин) — 1500 сом</option>
+              <option>Детский массаж (30 мин) — 1000 сом</option>
+              <option>Вакуумный массаж (40 мин) — 800 сом</option>
+              <option>Китайский массаж стоп (60 мин) — уточняйте</option>
+              <option>Не определился — помогите выбрать</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2 text-slate-300">Удобная дата и время</label>
+            <input type="text" placeholder="Например: завтра в 9:00 утра" class="w-full bg-slate-900/50 border border-slate-700 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:border-teal-500 focus:outline-none transition-colors">
+          </div>
+          <label class="flex items-start gap-3 p-3 bg-teal-500/10 border border-teal-500/30 rounded-lg cursor-pointer">
+            <input type="checkbox" id="fromSite" checked class="mt-1 w-5 h-5 accent-teal-500 flex-shrink-0">
+            <span class="text-sm text-slate-300">Я записался через сайт — хочу получить скидку 200 сом на первый визит</span>
+          </label>
+          <a href="#" id="submitBtn" class="block text-center w-full pulse-glow bg-gradient-to-r from-green-500 to-green-600 text-slate-900 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-all">
+            💬 Отправить в WhatsApp
+          </a>
+        </form>
+
+        <div id="successMsg" class="hidden mt-4 p-4 bg-teal-500/10 border border-teal-500/30 rounded-lg text-teal-400 text-center">
+          ✅ Отлично! Сейчас откроется WhatsApp. Отправьте сообщение — мы подтвердим запись.
+        </div>
+      </div>
+
+      <!-- Контакты -->
+      <div class="space-y-6">
+        <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-2xl p-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-teal-500/10 rounded-full flex items-center justify-center text-2xl">📱</div>
+            <div>
+              <div class="text-sm text-slate-400">WhatsApp (запись)</div>
+              <a href="https://wa.me/996708084545" class="text-xl font-bold hover:text-teal-400 transition-colors">+996 708 084 545</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-2xl p-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-teal-500/10 rounded-full flex items-center justify-center text-2xl">📍</div>
+            <div>
+              <div class="text-sm text-slate-400">Адрес</div>
+              <div class="text-lg font-bold">Ак-Босого, ул. Чуй-32, 45А</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-2xl p-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-teal-500/10 rounded-full flex items-center justify-center text-2xl">⏰</div>
+            <div>
+              <div class="text-sm text-slate-400">График</div>
+              <div class="text-lg font-bold">Ежедневно 7:00 — 12:00</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/996708084545" class="block bg-gradient-to-r from-green-500 to-green-600 hover:from-green-400 hover:to-green-500 text-slate-900 py-4 rounded-2xl font-bold text-center text-lg transition-all hover:scale-105">
+          💬 Позвонить в WhatsApp →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Подвал -->
+<footer class="py-8 px-4 border-t border-slate-800 bg-slate-950">
+  <div class="max-w-6xl mx-auto text-center text-slate-500">
+    <p class="text-lg mb-2">© 2026 Массажный центр <span class="text-teal-400 font-semibold">TAPAN</span></p>
+    <p class="text-sm">г. Бишкек, Ак-Босого, ул. Чуй-32, дом 45А</p>
+    <p class="text-sm mt-1">
+      <a href="https://wa.me/996708084545" class="hover:text-teal-400 transition-colors">WhatsApp: +996 708 084 545</a> · Ежедневно 7:00–12:00
+    </p>
+  </div>
+</footer>
+
+<!-- Кнопка "Наверх" -->
+<button id="scrollTop" class="hidden fixed bottom-6 right-6 bg-teal-500 hover:bg-teal-400 text-slate-900 w-12 h-12 rounded-full shadow-lg flex items-center justify-center text-xl transition-all hover:scale-110 z-40">
+  ↑
+</button>
+
+<script>
+// Кнопка "Наверх"
+const scrollTopBtn = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 500) {
+    scrollTopBtn.classList.remove('hidden');
+    scrollTopBtn.classList.add('flex');
+  } else {
+    scrollTopBtn.classList.add('hidden');
+    scrollTopBtn.classList.remove('flex');
+  }
+});
+scrollTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Обработка формы — собирает данные и отправляет в WhatsApp
+document.getElementById('submitBtn').addEventListener('click', function(e) {
+  e.preventDefault();
+  const form = document.getElementById('bookingForm');
+  const inputs = form.querySelectorAll('input, select');
+  const name = inputs[0].value.trim() || 'Клиент';
+  const phone = inputs[1].value.trim();
+  const service = inputs[2].value;
+  const time = inputs[3].value.trim() || 'не указано';
+  const fromSite = document.getElementById('fromSite').checked;
+
+  if (!phone) {
+    alert('Пожалуйста, укажите ваш телефон');
+    inputs[1].focus();
+    return;
+  }
+  if (!service) {
+    alert('Пожалуйста, выберите услугу');
+    inputs[2].focus();
+    return;
+  }
+
+  const source = fromSite ? '%0A✅ Записался через сайт (скидка 200 сом)' : '';
+  const message = `Здравствуйте! Хочу записаться на массаж в TAPAN.%0A%0A👤 Имя: ${name}%0A📞 Телефон: ${phone}%0A💆 Услуга: ${service}%0A🕐 Удобное время: ${time}${source}%0A%0AЖду подтверждения записи.`;
+  window.open(`https://wa.me/996708084545?text=${message}`, '_blank');
+
+  document.getElementById('successMsg').classList.remove('hidden');
+  setTimeout(() => form.reset(), 2000);
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+name: deploy-site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Зависимости
+        run: |
+          cd tapan-site/build
+          npm install
+          pip install pillow
+
+      - name: Собрать единый HTML
+        run: |
+          cd tapan-site/build
+          ./node_modules/.bin/tailwindcss -i input.css -o output.css --minify
+          python3 build_standalone.py
+
+      - name: Проверить перед публикацией
+        run: python3 tapan-site/build/check_site_prices.py --local tapan-site/dist/TAPAN-лендинг.html
+
+      - name: Собрать папку публикации
+        run: |
+          mkdir -p _site/media
+          cp tapan-site/dist/TAPAN-лендинг.html _site/index.html
+          cp media/* _site/media/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
