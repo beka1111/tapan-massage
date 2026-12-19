@@ -100,6 +100,8 @@ details[open] summary::before {
           💬 WhatsApp
         </a>
       </div>
+
+      <p class="text-center mt-5 text-teal-300 font-semibold text-sm md:text-base">Запись только через WhatsApp: +996 708 084 545</p>
     </div>
 
     <div class="fade-in hidden md:block">
@@ -646,6 +648,7 @@ details[open] summary::before {
       </div>
       <h2 class="text-4xl md:text-5xl font-bold mb-4">Запишитесь <span class="gradient-text">прямо сейчас</span></h2>
       <p class="text-slate-400 text-lg">Заполните форму — сайт сам откроет WhatsApp с готовым сообщением</p>
+      <p class="text-teal-300 font-semibold mt-2">Запись только через WhatsApp: +996 708 084 545</p>
     </div>
 
     <div class="grid md:grid-cols-2 gap-8">
@@ -790,6 +793,7 @@ document.getElementById('submitBtn').addEventListener('click', function(e) {
 
   document.getElementById('successMsg').classList.remove('hidden');
   setTimeout(() => form.reset(), 2000);
+  setTimeout(() => { window.location.href = 'thanks.html'; }, 1500); // TAPAN_REDIRECT_THANKS
 });
 </script>
 

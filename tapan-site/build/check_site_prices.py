@@ -18,7 +18,7 @@ import time
 import urllib.error
 import urllib.request
 
-DEFAULT_URL = "https://9z6fa21e4h8fn.space.mcode.io"
+DEFAULT_URL = "https://https://https://bwjaq5wivhvzg.space.mcode.io"
 
 REQUIRED = [
     "wa.me/996708084545",

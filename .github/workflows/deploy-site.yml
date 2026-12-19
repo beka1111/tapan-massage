@@ -34,7 +34,8 @@ jobs:
         run: |
           cd tapan-site/build
           ./node_modules/.bin/tailwindcss -i input.css -o output.css --minify
-          python3 build_standalone.py
+          python3 build_standalone.py --out ../dist/TAPAN-лендинг.html
+          python3 build_standalone.py --keep-redirect --out ../dist/index.html
 
       - name: Проверить перед публикацией
         run: python3 tapan-site/build/check_site_prices.py --local tapan-site/dist/TAPAN-лендинг.html
@@ -42,7 +43,9 @@ jobs:
       - name: Собрать папку публикации
         run: |
           mkdir -p _site/media
-          cp tapan-site/dist/TAPAN-лендинг.html _site/index.html
+          cp tapan-site/dist/index.html _site/index.html
+          cp tapan-site/dist/TAPAN-лендинг.html _site/TAPAN-лендинг.html
+          cp tapan-site/thanks.html _site/thanks.html
           cp media/* _site/media/
 
       - uses: actions/configure-pages@v5

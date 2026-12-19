@@ -1,5 +1,5 @@
 module.exports = {
-  content: ["/workspace/work/landing-massage/index.html"],
+  content: ["../index.html", "../thanks.html"],
   theme: { extend: {} },
   plugins: []
-};
+}

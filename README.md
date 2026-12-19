@@ -1,6 +1,6 @@
 # TAPAN — массажный центр, Бишкек
 
-Сайт: https://9z6fa21e4h8fn.space.mcode.io (текущий хостинг)
+Сайт: https://https://bwjaq5wivhvzg.space.mcode.io (текущий хостинг)
 Постоянный адрес после переезда на GitHub Pages: https://<твой-логин>.github.io/tapan-massage/
 
 ## Что внутри

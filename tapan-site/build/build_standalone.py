@@ -32,7 +32,7 @@ ROOT = HERE.parent
 
 ALLOWED_EXTERNAL = ("wa.me", "2gis.kg", "maps.app.goo.gl")
 
-def build(src, img_dir, css_file, out_file, max_width, quality):
+def build(src, img_dir, css_file, out_file, max_width, quality, keep_redirect=False):
     html = Path(src).read_text(encoding="utf-8")
     css = Path(css_file).read_text(encoding="utf-8")
     nl = chr(10)
@@ -77,6 +77,13 @@ def build(src, img_dir, css_file, out_file, max_width, quality):
     if bad:
         raise SystemExit("Остались внешние ресурсы: " + ", ".join(bad[:5]))
 
+    # Редирект на thanks.html работает только на опубликованном сайте.
+    # В автономном одиночном файле страницы рядом нет — отключаем.
+    if not keep_redirect:
+        html = html.replace(
+            "setTimeout(() => { window.location.href = 'thanks.html'; }, 1500); // TAPAN_REDIRECT_THANKS",
+            "// редирект на thanks.html отключён в автономной версии")
+
     marker = "<!-- TAPAN: автономный лендинг в одном файле, работает без интернета -->"
     if marker not in html:
         html = html.replace("<title>", marker + nl + "<title>")
@@ -94,5 +101,7 @@ if __name__ == "__main__":
     ap.add_argument("--out", default=str(ROOT / "dist" / "TAPAN-лендинг.html"))
     ap.add_argument("--max-width", type=int, default=1200)
     ap.add_argument("--quality", type=int, default=80)
+    ap.add_argument("--keep-redirect", action="store_true",
+                    help="оставить редирект на thanks.html (для публикации на сервере)")
     a = ap.parse_args()
-    build(a.src, a.img, a.css, a.out, a.max_width, a.quality)
+    build(a.src, a.img, a.css, a.out, a.max_width, a.quality, a.keep_redirect)
