@@ -96,7 +96,8 @@ def main():
     sh("git", "add", "-A")
     sh("git", "commit", "-m", "Сайт TAPAN: исходники, медиа, автодеплой")
 
-    sh("git", "remote", "remove", "origin")
+    subprocess.run(["git", "remote", "remove", "origin"], cwd=REPO_DIR,
+                   capture_output=True, text=True)
     sh("git", "remote", "add", "origin", "https://github.com/%s/%s.git" % (login, args.repo))
 
     basic = base64.b64encode(("x-access-token:" + token).encode()).decode()
