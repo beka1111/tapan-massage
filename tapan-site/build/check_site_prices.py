@@ -18,7 +18,7 @@ import time
 import urllib.error
 import urllib.request
 
-DEFAULT_URL = "https://https://https://bwjaq5wivhvzg.space.mcode.io"
+DEFAULT_URL = "https://beka1111.github.io/tapan-massage/"
 
 REQUIRED = [
     "wa.me/996708084545",
